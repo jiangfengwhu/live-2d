@@ -1,0 +1,6 @@
+{
+  "name": "Cubism Studio — Live2D 生态调研与角色渲染台",
+  "description": "基于 Live2D Cubism Core SDK 的 WebGL 实时角色渲染演示、参数骨骼调节台与 GitHub 开源生态调研工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
